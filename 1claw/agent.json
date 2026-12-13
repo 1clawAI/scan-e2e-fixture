@@ -7,5 +7,5 @@
   "policies": [
     { "secret_path_pattern": "upstream/**", "permissions": ["read"] }
   ],
-  "denied_example": "internal/admin-token"
+  "denied_example": "restricted/admin-token"
 }
