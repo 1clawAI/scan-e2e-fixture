@@ -1,0 +1,2 @@
+# Planted for the pull request check: an old release with published advisories.
+jinja2==2.11.2
