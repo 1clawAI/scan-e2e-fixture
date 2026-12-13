@@ -1,0 +1,11 @@
+{
+  "vault": { "name": "scan-e2e-fixture", "description": "Example agent's vault (test fixture)" },
+  "agent": { "name": "scan-e2e-agent" },
+  "secrets": [
+    { "path": "upstream/api-key", "type": "api_key", "from_env": "UPSTREAM_API_KEY" }
+  ],
+  "policies": [
+    { "secret_path_pattern": "upstream/**", "permissions": ["read"] }
+  ],
+  "denied_example": "internal/admin-token"
+}
