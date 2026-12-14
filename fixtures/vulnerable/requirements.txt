@@ -1,2 +1,2 @@
-requests==2.19.0
-PyYAML==5.3
+requests==2.33.0
+PyYAML==5.4
